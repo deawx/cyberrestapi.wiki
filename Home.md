@@ -7,7 +7,7 @@
 
 ## สารบัญ
 
-1. [[Getting-Started]] — ติดตั้งและรันโปรเจกต์
+1. [[Getting Started]] — ติดตั้งและรันโปรเจกต์
 2. [[Configuration]] — ค่าใน `.env`
 3. [[CLI]] — คำสั่ง `php deawx`
 4. [[Routing]] — กำหนด endpoint

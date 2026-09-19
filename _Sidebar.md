@@ -1,8 +1,8 @@
 **CyberRestAPI**
 
 * [[Home]]
-* [[Getting-Started|เริ่มต้นใช้งาน]]
-* [[Configuration|ค่าคอนฟิก]]
+* [[เริ่มต้นใช้งาน|Getting Started]]
+* [[ค่าคอนฟิก|Configuration]]
 * [[CLI]]
 * [[Routing]]
 * [[Controllers]]
